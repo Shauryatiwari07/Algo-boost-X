@@ -3,7 +3,7 @@
 
 TokenIQ is an institutional-grade algorithmic trading application designed to analyze cryptocurrency market data, generate quantitative trading signals, execute orders automatically, and manage risk through the **Delta Exchange Testnet**.
 
----
+
 
 ## 🏆 Hackathon Judging Alignment
 
